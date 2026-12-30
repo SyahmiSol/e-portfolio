@@ -1,2 +1,12 @@
-# e-portfolio
-This repository is used for my e-portfolio in Technology and Information System.
+# E-Portfolio
+
+E-portfolio where I showcase my projects and experience.
+
+## Events & Reflections
+
+| Date | Event | Summary |
+| :--- | :--- | :--- |
+| Oct 2026 | NALI 2026 | Human-AI Synergy in Pedagogy & MindfulPlay AI interview |
+| Oct 2026 | INDUSTRY TALK 1 | From Developer to CEO |
+| Nov 2026 | PC ASSEMBLY | Breakdown the basic components of a personal computer |
+| Dec 2026 | INDUSTRY TALK 2 | Future career for CS/IT Graduates |
